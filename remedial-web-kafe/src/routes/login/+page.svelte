@@ -47,12 +47,12 @@
     <form onsubmit={kirim} class="form-login">
       <label>
         Email
-        <input type="email" bind:value={email} placeholder="admin@kafe.com" required />
+        <input type="email" bind:value={email} placeholder="Masukkan Email" required />
       </label>
 
       <label>
         Password
-        <input type="password" bind:value={password} placeholder="••••••••" required />
+        <input type="password" bind:value={password} placeholder="Masukkan Password" required />
       </label>
 
       <button type="submit" class="btn-submit" disabled={mengirim}>
